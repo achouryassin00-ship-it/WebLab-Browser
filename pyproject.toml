@@ -1,0 +1,15 @@
+[project]
+name = "weblab-browser"
+version = "1.0.0"
+description = "Navigateur Web personnalisé moderne et laboratoire réseau HTTP/TCP/Cache/Proxy/DNS pédagogique"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "PySide6>=6.7.0",
+    "pillow>=10.0.0",
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+python_files = ["test_*.py"]
+addopts = "-v --tb=short"

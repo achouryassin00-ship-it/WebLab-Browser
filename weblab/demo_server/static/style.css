@@ -1,0 +1,89 @@
+/* Feuille de style de l'exercice social.html (Cours M. Mohamed Hadj Kacem) */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: "Segoe UI", system-ui, -apple-system, sans-serif;
+    background: linear-gradient(135deg, #f1f5f9 0%, #e2e8f0 100%);
+    color: #0f172a;
+    padding: 32px 20px;
+    min-height: 100vh;
+}
+
+.page-frame {
+    max-width: 860px;
+    margin: 0 auto;
+    background: #ffffff;
+    border: 2px solid #0f172a;
+    border-radius: 12px;
+    padding: 28px 32px;
+    box-shadow: 0 16px 40px rgba(15, 23, 42, 0.08);
+}
+
+.hero-header {
+    display: flex;
+    align-items: center;
+    gap: 28px;
+    margin-bottom: 24px;
+    padding-bottom: 18px;
+    border-bottom: 2px solid #e2e8f0;
+}
+
+.brand-logo {
+    width: 150px;
+    height: 110px;
+    object-fit: contain;
+    border-radius: 10px;
+}
+
+.hero-titles h1 {
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 2.8rem;
+    font-weight: 800;
+    letter-spacing: 0.5px;
+    color: #0f172a;
+    margin-bottom: 8px;
+}
+
+.hero-titles h2 {
+    font-size: 1.45rem;
+    font-weight: 700;
+    color: #1e293b;
+}
+
+.product-showcase {
+    border: 2px solid #0f172a;
+    border-radius: 8px;
+    padding: 18px;
+    background: #f8fafc;
+    text-align: center;
+}
+
+.showcase-img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 6px;
+}
+
+.meta-footer {
+    margin-top: 18px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 10px;
+    font-size: 0.85rem;
+    color: #475569;
+}
+
+.badge {
+    background: #eff6ff;
+    color: #1d4ed8;
+    border: 1px solid #bfdbfe;
+    padding: 4px 10px;
+    border-radius: 999px;
+    font-weight: 600;
+}

@@ -1,0 +1,35 @@
+# ==============================================================================
+# Exemple de fichier .htaccess (Chapitre III — Configuration locale par répertoire)
+# Nécessite : AllowOverride All (ou AuthConfig Limit FileInfo) dans httpd.conf
+# ==============================================================================
+
+# 1. Désactiver le listage automatique des fichiers du répertoire
+Options -Indexes
+
+# 2. Page par défaut du répertoire
+DirectoryIndex social.html index.html
+
+# 3. Authentification HTTP Basic
+AuthType Basic
+AuthName "isims"
+AuthUserFile "C:/Users/DELL/Desktop/WebLab-Browser/apache/htpasswd.example"
+AuthGroupFile "C:/Users/DELL/Desktop/WebLab-Browser/apache/htgroup.example"
+
+<Limit GET POST HEAD>
+    Require group isims
+</Limit>
+
+<Limit PUT DELETE>
+    Require user Admin
+</Limit>
+
+# 4. Redirections locales 301 et 302
+Redirect 301 /exercice/ancien.html /exercices/social.html
+Redirect 302 /exercice/temp.html   /exercices/social.html
+
+# 5. Politique de Cache HTTP/1.1
+<IfModule mod_headers.c>
+    <FilesMatch "\.(png|jpg|jpeg|css)$">
+        Header set Cache-Control "public, max-age=432000"
+    </FilesMatch>
+</IfModule>

@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#2563EB"/>
+      <stop offset="50%" stop-color="#4F46E5"/>
+      <stop offset="100%" stop-color="#06B6D4"/>
+    </linearGradient>
+    <linearGradient id="pulseGrad" x1="0%" y1="50%" x2="100%" y2="50%">
+      <stop offset="0%" stop-color="#38BDF8"/>
+      <stop offset="100%" stop-color="#A7F3D0"/>
+    </linearGradient>
+  </defs>
+  <rect x="8" y="8" width="112" height="112" rx="28" fill="url(#bgGrad)"/>
+  <!-- Globe / Web arcs -->
+  <circle cx="64" cy="64" r="36" fill="none" stroke="#FFFFFF" stroke-width="4.5" stroke-opacity="0.92"/>
+  <ellipse cx="64" cy="64" rx="18" ry="36" fill="none" stroke="#FFFFFF" stroke-width="3.2" stroke-opacity="0.72"/>
+  <line x1="28" y1="64" x2="100" y2="64" stroke="#FFFFFF" stroke-width="2.8" stroke-opacity="0.55"/>
+  <!-- HTTP Network Sequence Pulse Wave -->
+  <path d="M 22 76 L 42 76 L 51 50 L 63 84 L 75 44 L 85 76 L 106 76"
+        fill="none" stroke="url(#pulseGrad)" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="22" cy="76" r="4.5" fill="#A7F3D0"/>
+  <circle cx="106" cy="76" r="4.5" fill="#38BDF8"/>
+</svg>
